@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> age caculator</title>
+<style>
+body{
+background-image: url(https://tse2.mm.bing.net/th/id/OIP.JaXvMFlRJd8UqTo3S457GgHaDI?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3);
+background-repeat: no-repeat;
+background-size: cover;
+color:red;
+}
+</style>
+</head>
+<body>
+<center>
+<h1> age calculator</h1>
+<p> enter birthdate to calculatr your age and hit the green buton to show calculation </p>
+<div>
+<label>enter your age </label>
+<input type="date" id="bks"><br><br>
+<button onclick="ageCalculator()"> calculate age </button>
+<p id="sn"></p>
+</div>
+</center>
+<script> 
+function ageCalculator(){
+let a=document.getElementById("bks").value;
+let birth = new Date(a).getFullYear();
+let now = new Date().getFullYear();
+let age = now - birth;
+document.getElementById("sn").innerHTML = "Your age is: " + age + " years";
+}
+</script>
+</body>
+</html>
